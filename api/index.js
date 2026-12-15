@@ -6,8 +6,8 @@ const bitchord = createBitChordAuth({
 const MANIFEST = {
     id: 'dev.akira.bitchord-hires',
     name: 'juanjob hi res',
-    version: '1.2.3',
-    description: 'Multi-source lossless addon: Qobuz hi-res, Tidal, Monochrome, Netease, Deezer catalogue. Automatic failover.',
+    version: '1.2.6',
+    description: 'Lossless addon: Arcod hi-res (up to 24/192) as the main audio source and PencariMusic as backup (direct with proxy fallback). Only rows with their own audio. Automatic failover.',
     resources: ['search', 'stream'],
     bitchordAuth: false,
     checkValidLossless: 0,
